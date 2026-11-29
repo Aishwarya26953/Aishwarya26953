@@ -160,7 +160,7 @@ Customer segmentation using RFM and behavioral features, clustering methods and 
 
 <a href="https://aishwarya26953.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-06B6D4?style=for-the-badge"/></a>
 <a href="https://www.linkedin.com/in/m-a-aishwarya-0b00292a3"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mmaaishwarya@gmail.com?subject=Hello%20Aishwarya"><img src="https://img.shields.io/badge/Email-Contact-DB2777?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aishwarya"/></a>
+[![Email](https://img.shields.io/badge/Email-Contact-DB2777?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=mmaagishwarya@gmail.com&su=Hello%20Aishwarya)
 
 <br/><br/>
 <sub>Learning by building · Growing through challenges · Creating with curiosity</sub>
