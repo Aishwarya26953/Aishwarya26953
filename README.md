@@ -150,7 +150,7 @@ Customer segmentation using RFM and behavioral features, clustering methods and 
 
 <div align="center">
 
-`Full Stack Development` · `AI & Machine Learning` · `Generative AI` · `Data Analytics` · `REST APIs` · `Open Source`
+`Web Development` · `AI & Machine Learning` · `Generative AI` · `Data Analytics` · `REST APIs` · `Open Source`
 
 </div>
 
