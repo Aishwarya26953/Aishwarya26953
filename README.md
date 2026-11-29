@@ -93,7 +93,7 @@ Customer segmentation using RFM and behavioral features, clustering methods and 
 |---|---|---|
 | AI & ML Intern | AENEXZ · Remote | Jan 2026 – Apr 2026 |
 | Web Development Intern | TopperRank · Remote | Aug 2025 – Oct 2025 |
-| Java Programming Intern | InternPe | Dec 2024 |
+| Java Programming Intern | InternPe · Remote  | Dec 2024 |
 
 ---
 
