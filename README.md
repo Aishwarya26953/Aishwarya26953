@@ -7,7 +7,9 @@
 <p>
 <a href="https://aishwarya26953.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/m-a-aishwarya-0b00292a3"><img src="https://img.shields.io/badge/LINKEDIN-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mmaaishwarya@gmail.com?subject=Hello%20Aishwarya"><img src="https://img.shields.io/badge/EMAIL-Contact%20me-DB2777?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aishwarya"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mmaagishwarya@gmail.com&su=Hello%20Aishwarya">
+  <img src="https://img.shields.io/badge/EMAIL-Contact%20me-DB2777?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aishwarya"/>
+</a>
 <a href="https://github.com/Aishwarya26953?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore-7C3AED?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
